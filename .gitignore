@@ -1,14 +1,12 @@
 node_modules/
+.next/
 data/
 .env
+.env.*
+!.env.example
 *.db
-
-.env
-data/
-node_modules
-backup-*/
-Claude outputs/
-source-code/
-*.db*
+*.db-*
 secret.key
-test-results/
+backup-*/
+*.tsbuildinfo
+next-env.d.ts

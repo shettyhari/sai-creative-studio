@@ -1,0 +1,14 @@
+node_modules/
+data/
+.env
+*.db
+
+.env
+data/
+node_modules
+backup-*/
+Claude outputs/
+source-code/
+*.db*
+secret.key
+test-results/
